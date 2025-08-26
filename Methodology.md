@@ -1,3 +1,5 @@
+# Methodology — Cohort & Logistic Regression
+
 ## Study Design (Simulated)
 We simulate a cross-sectional cohort with:
 - **Exposure**: binary drug exposure (exposed vs not exposed).
